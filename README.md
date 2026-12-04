@@ -35,7 +35,7 @@ superstore-sales-analytics-dashboard/
 ⚙️ Installation and Setup
 Clone the repository:
 bash
-git clone https://github.com/YOUR_USERNAME/superstore-sales-analytics-dashboard.git
+git clone https://github.com/Dhanunjay0809/superstore-sales-analytics-dashboard/tree/main
 
 Navigate to the project:
 bash
