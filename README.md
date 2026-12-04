@@ -30,7 +30,6 @@ superstore-sales-analytics-dashboard/
 ├── data/
 ├── requirements.txt
 ├── README.md
-└── .gitignore
 
 ⚙️ Installation and Setup
 Clone the repository:
